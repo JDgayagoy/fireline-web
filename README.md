@@ -24,7 +24,7 @@ cp .env.example .env
 ```
 Fill in:
 ```env
-NEXT_PUBLIC_API_URL=https://fireline-backend-2jhp.onrender.com/api
+NEXT_PUBLIC_API_URL=https://fireline-backend-f428.onrender.com/api
 NEXT_PUBLIC_SUPABASE_URL=https://your-supabase-id.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
 NEXT_PUBLIC_VAPID_PUBLIC_KEY=your-vapid-public-key
